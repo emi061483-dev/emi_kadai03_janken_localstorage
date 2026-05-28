@@ -304,6 +304,35 @@ button {
   transform: translateY(1px) scale(0.98);
 }
 
+.reset-all {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  min-width: 210px;
+  min-height: 44px;
+  padding: 0 22px;
+  border: 0;
+  border-radius: 999px;
+  background: #7f1d1d;
+  color: #fff;
+  font-size: 13px;
+  font-weight: 700;
+  cursor: pointer;
+  box-shadow: 0 10px 22px rgba(127, 29, 29, 0.22);
+  transition: transform 0.14s ease, box-shadow 0.14s ease, background-color 0.14s ease;
+}
+
+.reset-all:hover {
+  background: #991b1b;
+  box-shadow: 0 14px 26px rgba(127, 29, 29, 0.28);
+  transform: translateY(-1px);
+}
+
+.reset-all:active {
+  box-shadow: 0 7px 16px rgba(127, 29, 29, 0.18);
+  transform: translateY(1px) scale(0.98);
+}
+
 .history-list {
   display: grid;
   max-height: 220px;

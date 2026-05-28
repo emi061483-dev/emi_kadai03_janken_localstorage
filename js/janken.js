@@ -118,6 +118,15 @@ $(".reset-button").on("click", function () {
   reset();
 });
 
+//全部リセットボタンを押下した時
+$(".reset-all").on("click", function () {
+  $("#playerHand").html("-");
+  $("#computerHand").html("-");
+  $("#playCount").html("1回目");
+  $("#ruleMessage").html("まずはコンピューターと勝負しよう");
+  resetAll();
+});
+
 //じゃんけんボタン押下時共通処理
 function pushHandsButton(jankenHandsValue) {
   var result = isMemoryJanken
@@ -149,6 +158,14 @@ function savePlayerHand(playerHand) {
 
 //リセット処理
 function reset() {
+  beforeCount = 0;
+  playCount = 0;
+  isMemoryJanken = false;
+  sessionStorage.removeItem(STORAGE_KEY_PLAYER_HANDS);
+}
+
+//全部リセット処理
+function resetAll() {
   beforeCount = 0;
   playCount = 0;
   isMemoryJanken = false;
